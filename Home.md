@@ -1,1 +1,14 @@
-Welcome to the assorted wiki!
+Assorted tools, scripts and documentation.
+
+Project information:
+
+* Status: experimental
+* C source files are released under GNU Lesser General Public License (LGPL) version 3
+* Python scripts are released under Apache License (APL) version 2
+* Documentation is released under GNU Free Documentation License (GFDL) version 1.3
+
+
+For more information see:
+
+* [Documentation](https://github.com/libyal/assorted/tree/main/documentation)
+
